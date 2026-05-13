@@ -1,6 +1,6 @@
 // COMP2521 25T3 - Assignment 2
 // Implementation of boulder climbing algorithms
-// Written by Xingyu Tang (x5691921)
+// Written by Xingyu Tang
 
 #include <assert.h>
 #include <limits.h>
