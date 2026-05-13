@@ -1,4 +1,4 @@
-# Climber
+# Bouldering Path Optimiser
 
 ## Overview
 Calculates the most efficient path a climber can take on a bouldering course. Focuses on graph algorithms and algorithmic efficiency. Completed as part of a university computing course
