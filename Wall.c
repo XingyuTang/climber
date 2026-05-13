@@ -1,6 +1,6 @@
 // COMP2521 25T3 - Assignment 2
 // Implementation of the Wall ADT
-// Written by Xingyu Tang (z5691921)
+// Written by Xingyu Tang
 
 #include <assert.h>
 #include <math.h>
